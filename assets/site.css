@@ -14,3 +14,37 @@ h1,h2,h3,p{margin:0}h1,h2,h3{font-weight:690;letter-spacing:-.055em;line-height:
 /* Bring the work into the first viewport instead of a separate slogan hero. */
 .projects-section{padding-top:48px}.project-heading{align-items:flex-end;margin-bottom:26px}.project-heading h1{font-size:clamp(40px,5vw,64px);line-height:1.08;letter-spacing:-.057em;margin-top:8px}.project-heading>p{max-width:330px;text-align:right;line-height:1.6}.project-heading .hero-byline{font-size:15px}
 @media(max-width:650px){.projects-section{padding-top:28px}.project-heading{align-items:flex-start;gap:10px;margin-bottom:20px}.project-heading h1{font-size:40px;margin-top:6px}.project-heading>p{text-align:left;font-size:14px;max-width:310px}.project-heading .hero-byline{font-size:14px}.product-copy{padding-top:28px}}
+
+
+/* Project-specific motion. Content is fully visible without JavaScript. */
+:root{--motion-ease:cubic-bezier(.22,.61,.36,1);--motion-fast:180ms;--motion-enter:520ms}
+.projects-section{padding-top:28px}
+.project-heading{margin-bottom:20px}
+.project-heading h1{margin:0;font-size:36px;letter-spacing:-.035em;line-height:1.2}
+.project-card,.mac-preview,.phone-preview,.notification-preview,.rise-app-icon{transition:transform var(--motion-fast) var(--motion-ease),box-shadow var(--motion-fast) var(--motion-ease)}
+.button{transition:background var(--motion-fast) var(--motion-ease),transform var(--motion-fast) var(--motion-ease)}
+.button:active{transform:scale(.98)}
+.text-link span{display:inline-block;transition:transform var(--motion-fast) var(--motion-ease)}
+@media (hover:hover) and (pointer:fine){
+ .product-card:hover .mac-preview{transform:translate(-7px,0);box-shadow:0 26px 48px #25443c22}
+ .product-card:hover .phone-preview{transform:translate(-31px,14px);box-shadow:0 26px 48px #2223312a}
+ .product-card:hover .notification-preview{transform:translateY(-3px) rotate(-2deg)}
+ .text-link:hover span{transform:translateX(3px)}
+ .post-row:hover .post-end>span{transform:translate(2px,-2px)}
+}
+.post-end>span{transition:transform var(--motion-fast) var(--motion-ease)}
+@keyframes rise-in{from{opacity:.42;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes timeline-in{from{transform:scaleX(.05);opacity:.2}to{transform:scaleX(1);opacity:1}}
+@keyframes notification-in{from{opacity:0;transform:translateX(12px) rotate(-2deg)}to{opacity:1;transform:translateX(0) rotate(-2deg)}}
+.motion-revealed{animation:rise-in var(--motion-enter) var(--motion-ease) both}
+.product-card:nth-child(2).motion-revealed{animation-delay:100ms}
+.rise-card.motion-revealed .day-chart>i{transform-origin:left center;animation:timeline-in 480ms var(--motion-ease) backwards}
+.rise-card.motion-revealed .day-chart>i:nth-child(1){animation-delay:340ms}
+.rise-card.motion-revealed .day-chart>i:nth-child(2){animation-delay:410ms}
+.rise-card.motion-revealed .day-chart>i:nth-child(3){animation-delay:480ms}
+.rise-card.motion-revealed .day-chart>i:nth-child(4){animation-delay:550ms}
+.rise-card.motion-revealed .day-chart>i:nth-child(5){animation-delay:620ms}
+.rise-card.motion-revealed .day-chart>i:nth-child(6){animation-delay:690ms}
+.sms-card.motion-revealed .notification-preview{animation:notification-in 520ms var(--motion-ease) 420ms backwards}
+@media(max-width:650px){.projects-section{padding-top:22px}.project-heading{margin-bottom:16px}.project-heading h1{font-size:30px}.product-card:nth-child(2).motion-revealed{animation-delay:0ms}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}.button:active{transform:none}}
