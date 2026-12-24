@@ -7,8 +7,8 @@
 <meta name="description" content="yeideal 的个人主页。独立开发者，分享好用的软件和开发手记。">
 <title>yeideal · 独立开发者</title>
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/site.css?v=20261223-pkg1">
-<script src="assets/motion.js?v=20261223-pkg1" defer></script>
+<link rel="stylesheet" href="assets/site.css?v=20261224-idea1">
+<script src="assets/motion.js?v=20261224-idea1" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">跳到正文</a>
@@ -83,12 +83,33 @@
 </div>
 <div class="product-foot"><p>安装包、构建记录和历史版本集中管理，数据保存在你自己的服务器。</p><span>Linux AMD64 / ARM64</span></div>
 </article>
+<article class="product-card idea-card" id="idea-service-control">
+<div class="product-copy">
+<span class="product-meta">IntelliJ IDEA · 开发工具</span>
+<h3>IDEA Service Control</h3>
+<p class="product-tagline">不离开终端，也能管理 IDE 服务。</p>
+<div class="product-actions"><a class="button primary" href="https://github.com/yeideal/idea-service-control/releases/latest">下载 <span aria-hidden="true">↓</span></a><a class="text-link" href="posts/idea-service-control.html">了解更多 <span aria-hidden="true">›</span></a></div>
+</div>
+<div class="product-stage idea-stage" role="img" aria-label="终端通过本地插件查询和重启 IDEA 已有运行配置的功能示意">
+<div class="idea-terminal">
+<div class="idea-terminal-bar"><span class="traffic"><i></i><i></i><i></i></span><span>Terminal · IDEA Service Control</span><span></span></div>
+<div class="idea-terminal-body">
+<div class="idea-command"><span>$</span> idea_service_control.sh status</div>
+<div class="idea-list"><div><span>GatewayApplication</span><strong><i></i> RUNNING</strong></div><div><span>DemoApplication</span><strong><i></i> RUNNING</strong></div><div><span>TestApplication</span><strong class="stopped"><i></i> STOPPED</strong></div></div>
+<div class="idea-command secondary-command"><span>$</span> idea_service_control.sh restart gateway</div>
+<div class="idea-response">↻ restarting: GatewayApplication</div>
+</div>
+<div class="idea-terminal-foot"><span><i></i> Local bridge</span><span>Run · Debug · Services</span></div>
+</div></div>
+<div class="product-foot"><p>复用 IDEA 已有运行配置，保留调试模式与控制台。适合终端、AI Agent 和多服务开发。</p><span>IntelliJ IDEA 2026.3.1 · 指定 Build</span></div>
+</article>
 </div>
 <div class="more-projects"><p>更多工具正在路上。</p><a class="text-link" href="https://github.com/yeideal">关注我的 GitHub <span aria-hidden="true">↗</span></a></div>
 </section>
 <section id="writing" class="writing-section shell">
 <div class="section-heading"><h2>开发手记</h2><p>记录如何动手，以及为什么这样做。</p></div>
 <div class="posts">
+<a class="post-row" href="posts/idea-service-control.html"><div class="post-body"><span class="category">项目介绍</span><h3>把 IDEA 的服务控制交给一条命令</h3><p>既让终端和 AI Agent 能管理服务，也不丢失 IDE 原有的调试体验。</p></div><div class="post-end"><time datetime="2026-12-24">2026.12.24</time><span aria-hidden="true">↗</span></div></a>
 <a class="post-row" href="posts/pkg-manager.html"><div class="post-body"><span class="category">项目介绍</span><h3>让移动端版本发布不再散落各处</h3><p>从安装包、构建记录到版本历史，用自己的服务器管理发布流程。</p></div><div class="post-end"><time datetime="2026-12-23">2026.12.23</time><span aria-hidden="true">↗</span></div></a>
 <a class="post-row" href="posts/riserhythm.html"><div class="post-body"><span class="category">项目介绍</span><h3>有了升降桌，还得记得站起来</h3><p>聊聊 RiseRhythm 的诞生、姿势记录和不打扰工作的提醒设计。</p></div><div class="post-end"><time datetime="2026-12-23">2026.12.23</time><span aria-hidden="true">↗</span></div></a>
 <a class="post-row" href="posts/message-receiver.html"><div class="post-body"><span class="category">项目介绍</span><h3>为什么做短信转发器？</h3><p>从日常的小麻烦开始，聊聊规则、隐私、可独立使用的设计。</p></div><div class="post-end"><time datetime="2026-12-23">2026.12.23</time><span aria-hidden="true">↗</span></div></a>
